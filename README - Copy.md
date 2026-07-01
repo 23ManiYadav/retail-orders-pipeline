@@ -190,8 +190,3 @@ retail-orders-pipeline/
 
 ---
 
-## 👤 Author
-
-**P. Manikanta Yadav**
-GCP Data Engineer | Hyderabad, India
-[LinkedIn](https://linkedin.com/in/YOUR_PROFILE) · [GitHub](https://github.com/YOUR_USERNAME)
